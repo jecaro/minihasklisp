@@ -238,5 +238,5 @@ build the project and `haskell-language-server` for a better developer
 experience.
 
 [nix]: https://nixos.org/
-[status-png]: https://github.com/jecaro/minihasklisp/workflows/CI/badge.svg
-[status]: https://github.com/jecaro/minihasklisp/actions
+[status-png]: https://github.com/jecaro/minihasklisp/actions/workflows/nix-build.yml/badge.svg
+[status]: https://github.com/jecaro/minihasklisp/actions/workflows/nix-build.yml
